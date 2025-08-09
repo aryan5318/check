@@ -1,0 +1,21 @@
+.map-container {
+ 
+  height: 100vh;
+ 
+}
+
+@media (max-width: 768px) {
+  .map-container {
+    height: 50vh;
+    
+  }
+}
+@media(max-width:768px){
+    .dis{
+        
+       font-size: 8px;
+    }
+    .con{
+        width: 170px;
+    }
+}
